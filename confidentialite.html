@@ -46,11 +46,17 @@
   .callout{background:var(--brand-tint);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:var(--radius);padding:16px 18px;margin:18px 0}
   .callout p:last-child{margin-bottom:0}
   .callout p{font-size:.92rem}
+  footer{padding:28px 0 44px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.83rem;margin-top:30px}
+  .foot{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+  .scroll{overflow-x:auto}
+  .scroll table{min-width:520px}
   table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.9rem}
   th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{color:var(--brand-deep);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
-  footer{padding:28px 0 44px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.83rem;margin-top:30px}
-  .foot{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+  ol{margin:0 0 14px 20px}
+  .part{font-size:1.35rem;margin-top:48px;padding-top:26px;border-top:1px solid var(--line);scroll-margin-top:60px}
+  .part:first-of-type{margin-top:0;padding-top:0;border-top:0}
+  footer .links{display:flex;flex-wrap:wrap;gap:6px 18px}
 </style>
 </head>
 <body class="lang-fr">
@@ -61,6 +67,7 @@
     <div class="nav-right">
       <a href="/"><span class="fr">← Accueil</span><span class="en">← Home</span></a>
       <a href="/cgu"><span class="fr">CGU</span><span class="en">Terms</span></a>
+      <a href="/annexes"><span class="fr">Annexes</span><span class="en">Annexes</span></a>
       <button class="lang-btn" id="langBtn" onclick="toggleLang()">EN</button>
     </div>
   </div>
@@ -70,135 +77,143 @@
   <div class="container">
     <div class="kicker"><span class="fr">Protection des données</span><span class="en">Data protection</span></div>
     <h1><span class="fr">Politique de confidentialité</span><span class="en">Privacy Policy</span></h1>
-    <p class="meta">
-      <span class="fr">Version 1.3, en vigueur le 9 décembre 2026. Loi n°&#8239;2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun.</span>
-      <span class="en">Version 1.3, effective 9 December 2026. Cameroon Law No.&nbsp;2024/017 of 23 December 2024 on the protection of personal data.</span>
-    </p>
+    <p class="meta"><span class="fr">Version 2.0 – en vigueur depuis le 16 janvier 2027. Remplace la version 1.3 du 9 décembre 2026. Commune à tous les services Mvoe AI ; complétée par l’annexe de chaque service. Loi n° 2024/017 du 23 décembre 2024 relative à la protection des données à caractère personnel au Cameroun.</span><span class="en">Version 2.0 – in force since 16 January 2027. Replaces version 1.3 of 9 December 2026. Common to all Mvoe AI services; supplemented by the annex for each service. Law No. 2024/017 of 23 December 2024 on the protection of personal data in Cameroon.</span></p>
   </div>
 </div>
 
 <main>
 <div class="container">
 
-<div class="callout">
-  <p class="fr"><strong>État du service.</strong> Mvoe AI n'est pas encore ouvert au public. Aucune collecte de données auprès de patients n'a commencé à ce jour. La présente politique décrit à la fois le site <a href="https://mvoeai.com">mvoeai.com</a> tel qu'il fonctionne aujourd'hui et le service WhatsApp tel qu'il fonctionnera à son lancement, prévu au 4<sup>e</sup> trimestre 2026. Les sections relatives au service sont signalées comme telles.</p>
-  <p class="en"><strong>Service status.</strong> Mvoe AI is not yet open to the public. No collection of patient data has begun to date. This policy covers both the <a href="https://mvoeai.com">mvoeai.com</a> website as it operates today and the WhatsApp service as it will operate at launch, planned for Q4 2026. Sections concerning the service are marked as such.</p>
-</div>
-
-<h2><span class="fr">1. Responsable du traitement</span><span class="en">1. Data controller</span></h2>
-<p class="fr"><strong>Mvoe AI</strong><br>
-Yaoundé, Cameroun.<br>
-Contact&#8239;: <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a></p>
-<p class="en"><strong>Mvoe AI</strong><br>
-Yaoundé, Cameroon.<br>
-Contact: <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a></p>
-
+<p class="fr"><strong>État du service.</strong> Cette politique décrit le site mvoeai.com et les services Mvoe AI. Les sections relatives aux services s’appliquent à chaque service à compter de son ouverture. Un service ouvre après publication de son annexe.</p>
+<p class="en"><strong>Status of the service.</strong> This policy describes the mvoeai.com website and the Mvoe AI services. The sections on the services apply to each service from the day it opens. A service opens after its annex has been published.</p>
+<h2><span class="fr">1. Qui est responsable de vos données ?</span><span class="en">1. Who is responsible for your data?</span></h2>
+<p class="fr">Le responsable du traitement est l’entité désignée à l’article 1 des CGU (jusqu’à l’immatriculation de Mvoe AI SARL, son fondateur, agissant pour le compte de la société en formation, Yaoundé, Cameroun). Contact et délégué à la protection des données : <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>. Cette politique applique la <strong>loi n°2024/017 du 23 décembre 2024</strong> relative à la protection des données à caractère personnel au Cameroun et les autres textes camerounais applicables.</p>
+<p class="en">The data controller is the entity named in Article 1 of the Terms (until Mvoe AI SARL is registered, its founder, acting on behalf of the company in formation, Yaoundé, Cameroon). Contact and data protection officer: <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>. This policy applies <strong>Law No. 2024/017 of 23 December 2024</strong> on the protection of personal data in Cameroon and the other applicable Cameroonian texts.</p>
 <h2><span class="fr">2. Données que nous traitons</span><span class="en">2. Data we process</span></h2>
-
-<h3><span class="fr">2.1 Sur le site mvoeai.com (aujourd'hui)</span><span class="en">2.1 On the mvoeai.com website (today)</span></h3>
-<p class="fr">Le site est un site de présentation. Il ne comporte ni formulaire, ni compte utilisateur, ni outil de mesure d'audience. Nous ne déposons aucun cookie publicitaire ou analytique.</p>
-<p class="en">The website is informational. It has no forms, no user accounts and no analytics. We set no advertising or analytics cookies.</p>
+<p class="fr"><em>2.1 Sur le site.</em> Le site est un site de présentation. Il ne comporte ni formulaire, ni compte, ni outil de mesure d’audience, et ne dépose aucun cookie publicitaire ou analytique.</p>
+<p class="en"><em>2.1 On the website.</em> The website is a presentation website. It has no forms, no accounts and no audience measurement tool, and it sets no advertising or analytics cookies.</p>
 <ul>
-  <li><span class="fr"><strong>Journaux d'hébergement</strong>&#8239;: notre hébergeur web enregistre techniquement les requêtes, y compris l'adresse IP, à des fins de sécurité et de disponibilité.</span><span class="en"><strong>Hosting logs</strong>: our web host technically records requests, including IP address, for security and availability purposes.</span></li>
-  <li><span class="fr"><strong>Vidéo intégrée</strong>&#8239;: la vidéo de présentation est servie par une plateforme vidéo tierce en mode « sans cookie ». Si vous lancez la lecture, cette plateforme peut déposer des traceurs et recevoir des données depuis votre navigateur, selon ses propres conditions.</span><span class="en"><strong>Embedded video</strong>: the company film is served by a third-party video platform in privacy-enhanced mode. If you press play, that platform may set trackers and receive data from your browser, under its own terms.</span></li>
-  <li><span class="fr"><strong>Courriel</strong>&#8239;: si vous nous écrivez, nous traitons votre adresse et le contenu de votre message pour vous répondre.</span><span class="en"><strong>Email</strong>: if you write to us, we process your address and the content of your message in order to reply.</span></li>
+  <li><span class="fr"><strong>Journaux d’hébergement</strong> : notre hébergeur enregistre techniquement les requêtes, y compris l’adresse IP, pour la sécurité et la disponibilité.</span><span class="en"><strong>Hosting logs</strong>: our host technically records requests, including the IP address, for security and availability.</span></li>
+  <li><span class="fr"><strong>Vidéo intégrée</strong> : la vidéo de présentation est servie par une plateforme tierce en mode « sans cookie ». Si vous lancez la lecture, cette plateforme peut déposer des traceurs et recevoir des données, selon ses propres conditions.</span><span class="en"><strong>Embedded video</strong>: the presentation video is served by a third-party platform in “no-cookie” mode. If you start playing it, that platform may set trackers and receive data, under its own terms.</span></li>
+  <li><span class="fr"><strong>Courriel</strong> : si vous nous écrivez, nous traitons votre adresse et votre message pour vous répondre.</span><span class="en"><strong>Email</strong>: if you write to us, we process your address and your message in order to reply.</span></li>
 </ul>
-
-<h3><span class="fr">2.2 Sur le service WhatsApp (à compter du lancement)</span><span class="en">2.2 On the WhatsApp service (from launch)</span></h3>
-<p class="fr">Lorsque le service sera ouvert, l'utilisation se fera par échange de messages sur WhatsApp. Nous traiterons alors&#8239;:</p>
-<p class="en">When the service opens, use will take place by exchanging messages on WhatsApp. We will then process:</p>
-<table>
-  <tr><th><span class="fr">Donnée</span><span class="en">Data</span></th><th><span class="fr">Finalité</span><span class="en">Purpose</span></th></tr>
-  <tr>
-    <td><span class="fr">Numéro de téléphone WhatsApp</span><span class="en">WhatsApp phone number</span></td>
-    <td><span class="fr">Vous adresser la réponse à votre demande</span><span class="en">Sending you the answer to your request</span></td>
-  </tr>
-  <tr>
-    <td><span class="fr">Contenu des messages que vous envoyez</span><span class="en">Content of the messages you send</span></td>
-    <td><span class="fr">Comprendre ce que vous cherchez et vous répondre</span><span class="en">Understanding what you are looking for and answering you</span></td>
-  </tr>
-  <tr>
-    <td><span class="fr">Produit recherché (produit sanguin, médicament), zone ou ville indiquée, date et heure</span><span class="en">Product sought (blood product, medicine), area or city given, date and time</span></td>
-    <td><span class="fr">Fournir le service, puis produire des statistiques agrégées de demande</span><span class="en">Providing the service, then producing aggregated demand statistics</span></td>
-  </tr>
-  <tr>
-    <td><span class="fr">Messages des établissements partenaires déclarant leurs stocks</span><span class="en">Messages from partner facilities reporting their stock</span></td>
-    <td><span class="fr">Tenir à jour la disponibilité affichée</span><span class="en">Keeping displayed availability up to date</span></td>
-  </tr>
-</table>
-<p class="fr"><strong>Nous ne demandons pas de diagnostic, d'antécédent médical ni de pièce d'identité</strong>, et nous demandons aux utilisateurs de ne pas en communiquer. Les messages sont anonymisés automatiquement.</p>
-<p class="en"><strong>We do not ask for a diagnosis, medical history or identity document</strong>, and we ask users not to send any. Messages are anonymised automatically.</p>
-
-<h2><span class="fr">3. Base légale</span><span class="en">3. Lawful basis</span></h2>
-<ul>
-  <li><span class="fr"><strong>Votre consentement</strong>, donné en écrivant volontairement au service et rappelé dans le premier message automatique. Vous pouvez le retirer à tout moment (section 7).</span><span class="en"><strong>Your consent</strong>, given by writing to the service voluntarily and restated in the first automated reply. You may withdraw it at any time (section 7).</span></li>
-  <li><span class="fr"><strong>L'exécution du service</strong> que vous demandez.</span><span class="en"><strong>Performance of the service</strong> you request.</span></li>
-  <li><span class="fr"><strong>L'intérêt de santé publique</strong>, pour les seules statistiques agrégées et non identifiantes.</span><span class="en"><strong>Public health interest</strong>, for aggregated, non-identifying statistics only.</span></li>
-</ul>
-
-<h2><span class="fr">4. Destinataires et sous-traitants</span><span class="en">4. Recipients and processors</span></h2>
-<p class="fr">Nous ne vendons pas vos données personnelles. Nous ne vendons pas de profils de santé individuels. Interviennent dans la chaîne&#8239;:</p>
-<p class="en">We do not sell your personal data. We do not sell individual health profiles. The following take part in the chain:</p>
-<ul>
-  <li><span class="fr"><strong>Notre fournisseur de messagerie WhatsApp</strong>, qui achemine les messages. Par nature, les messages transitent par son infrastructure, située hors du Cameroun, et sont soumis aux conditions de WhatsApp.</span><span class="en"><strong>Our WhatsApp messaging provider</strong>, which carries the messages. By design, messages transit its infrastructure, located outside Cameroon, and are subject to WhatsApp's own terms.</span></li>
-  <li><span class="fr"><strong>Fournisseur de modèles d'IA</strong>, qui peut être situé hors du Cameroun. Il comprend la langue et interprète les demandes. Les contenus transmis sont préalablement anonymisés.</span><span class="en"><strong>AI model provider</strong>, which may be located outside Cameroon. It handles language understanding and interpretation of requests. Content sent is anonymised beforehand.</span></li>
-  <li><span class="fr"><strong>Nos prestataires d'hébergement</strong>, qui conservent les données dans le cadre d'obligations contractuelles de sécurité.</span><span class="en"><strong>Our hosting providers</strong>, which store data under contractual security obligations.</span></li>
-  <li><span class="fr"><strong>Les établissements de santé partenaires</strong> reçoivent uniquement ce qui est nécessaire pour répondre à une demande, jamais votre historique.</span><span class="en"><strong>Partner health facilities</strong> receive only what is necessary to answer a request, never your history.</span></li>
-</ul>
-<p class="fr">Toute transmission de données hors du Cameroun se fait dans les conditions prévues par la loi n°&#8239;2024/017 et les directives de l'ANTIC.</p>
-<p class="en">Any transfer of data outside Cameroon is made under the conditions provided by Law No.&nbsp;2024/017 and ANTIC directives.</p>
-
-<h2><span class="fr">5. Ce que nous ne faisons pas</span><span class="en">5. What we do not do</span></h2>
+<p class="fr"><em>2.2 Dans les services.</em></p>
+<p class="en"><em>2.2 In the services.</em></p>
+<div class="scroll"><table>
+  <tr><th><span class="fr">Catégorie</span><span class="en">Category</span></th><th><span class="fr">Exemples</span><span class="en">Examples</span></th><th><span class="fr">Source</span><span class="en">Source</span></th></tr>
+  <tr><td><span class="fr">Identifiants</span><span class="en">Identifiers</span></td><td><span class="fr">numéro de téléphone ou identifiant du compte de messagerie ; fonction du déclarant pour les établissements partenaires</span><span class="en">phone number or messaging account identifier; role of the person reporting for partner facilities</span></td><td><span class="fr">vous, la plateforme de messagerie, les établissements partenaires</span><span class="en">you, the messaging platform, partner facilities</span></td></tr>
+  <tr><td><span class="fr">Contenu de vos échanges</span><span class="en">Content of your exchanges</span></td><td><span class="fr">messages texte ; messages vocaux, images et documents dès leur activation, dans les conditions de l’annexe ; objet de la demande, date et heure ; déclarations des établissements partenaires</span><span class="en">text messages; voice messages, images and documents once activated, under the conditions of the annex; subject of the request, date and time; reports from partner facilities</span></td><td><span class="fr">Vous, les établissements partenaires</span><span class="en">You, partner facilities</span></td></tr>
+  <tr><td><span class="fr">Données de localisation</span><span class="en">Location data</span></td><td><span class="fr">commune, ville ou quartier ; jamais de position précise sans votre choix</span><span class="en">municipality, town or neighbourhood; never a precise position unless you choose to share it</span></td><td><span class="fr">Vous</span><span class="en">You</span></td></tr>
+  <tr><td><span class="fr">Données d’usage</span><span class="en">Usage data</span></td><td><span class="fr">fonctions utilisées, erreurs</span><span class="en">features used, errors</span></td><td><span class="fr">Automatique</span><span class="en">Automatic</span></td></tr>
+</table></div>
+<p class="fr"><em>2.3 Ce que nous ne demandons pas.</em> Nous ne demandons pas de diagnostic, d’antécédent médical ni de pièce d’identité, et nous vous demandons de ne pas en communiquer, ni toute autre donnée confidentielle ou sensible qui n’est pas nécessaire à votre demande. L’annexe de chaque service précise exactement les données collectées pour ce service. Nous collectons le minimum nécessaire à chaque finalité.</p>
+<p class="en"><em>2.3 What we do not ask for.</em> We do not ask for a diagnosis, medical history or identity document, and we ask you not to send any, nor any other confidential or sensitive data that is not necessary for your request. The annex for each service states exactly what data is collected for that service. We collect the minimum necessary for each purpose.</p>
+<h2><span class="fr">3. Pourquoi nous les utilisons : trois niveaux</span><span class="en">3. Why we use it: three levels</span></h2>
+<div class="scroll"><table>
+  <tr><th><span class="fr">Niveau</span><span class="en">Level</span></th><th><span class="fr">Finalité</span><span class="en">Purpose</span></th><th><span class="fr">Base juridique</span><span class="en">Legal basis</span></th><th><span class="fr">Votre choix</span><span class="en">Your choice</span></th></tr>
+  <tr><td><span class="fr">1</span><span class="en">1</span></td><td><span class="fr">Fournir le service : comprendre votre demande, répondre, sécuriser, prévenir les abus, respecter la loi</span><span class="en">Providing the service: understanding your request, answering, keeping it secure, preventing abuse, complying with the law</span></td><td><span class="fr">Votre consentement, donné par une réponse expresse au premier message, et exécution du service demandé ; obligation légale pour les conservations imposées</span><span class="en">Your consent, given by an express reply to the first message, and performance of the service requested; legal obligation for mandatory retention</span></td><td><span class="fr">Nécessaire pour utiliser le service</span><span class="en">Necessary to use the service</span></td></tr>
+  <tr><td><span class="fr">2</span><span class="en">2</span></td><td><span class="fr">Améliorer le service et entraîner ou améliorer nos modèles d’IA</span><span class="en">Improving the service and training or improving our AI models</span></td><td><span class="fr">Votre consentement, distinct et retirable</span><span class="en">Your consent, separate and withdrawable</span></td><td><span class="fr">Facultatif</span><span class="en">Optional</span></td></tr>
+  <tr><td><span class="fr">3</span><span class="en">3</span></td><td><span class="fr">Analyse, recherche et valorisation de données anonymisées, ou agrégées ne permettant d’identifier personne, seuls ou avec des partenaires académiques, publics ou privés</span><span class="en">Analysis, research and value-generating use of data that is anonymised, or aggregated so that no one can be identified, alone or with academic, public or private partners</span></td><td><span class="fr">Votre consentement pour la phase de production des données anonymisées ou agrégées ; les données anonymisées de façon irréversible ne relèvent ensuite plus de la loi</span><span class="en">Your consent for the stage of producing the anonymised or aggregated data; irreversibly anonymised data then no longer falls under the law</span></td><td><span class="fr">Facultatif</span><span class="en">Optional</span></td></tr>
+  <tr><td><span class="fr">3 bis</span><span class="en">3 bis</span></td><td><span class="fr">Statistiques agrégées de demande (volume par produit, zone et période), sans contenu de conversation</span><span class="en">Aggregated demand statistics (volume by product, area and period), without conversation content</span></td><td><span class="fr">Votre consentement et, pour le service santé, l’intérêt de santé publique</span><span class="en">Your consent and, for the health service, public health interest</span></td><td><span class="fr">Vous pouvez vous y opposer (section 9)</span><span class="en">You can object (section 9)</span></td></tr>
+</table></div>
+<h2><span class="fr">Ce que nous ne faisons pas</span><span class="en">What we do not do</span></h2>
 <ul>
   <li><span class="fr">Nous ne vendons ni ne louons de données identifiantes.</span><span class="en">We do not sell or rent identifying data.</span></li>
-  <li><span class="fr">Nous ne constituons ni ne commercialisons de profils de santé individuels.</span><span class="en">We do not build or sell individual health profiles.</span></li>
-  <li><span class="fr">Nous ne communiquons pas vos messages à des tiers à des fins commerciales.</span><span class="en">We do not pass your messages to third parties for commercial purposes.</span></li>
-  <li><span class="fr">Nous ne vendons aucun médicament et ne détenons aucun stock.</span><span class="en">We sell no medicines and hold no stock.</span></li>
+  <li><span class="fr">Nous ne constituons ni ne commercialisons de profils individuels, de santé ou autres.</span><span class="en">We do not build or market individual profiles, health-related or otherwise.</span></li>
+  <li><span class="fr">Nous ne communiquons pas le contenu de vos messages à des tiers à des fins commerciales.</span><span class="en">We do not pass the content of your messages to third parties for commercial purposes.</span></li>
+  <li><span class="fr">Les réponses du service sont générées automatiquement, à titre d’information. Nous ne prenons, sur le seul fondement d’un traitement automatisé, aucune décision produisant des effets juridiques à votre égard ou vous affectant de manière significative.</span><span class="en">The service’s replies are generated automatically, for information. We do not take, solely on the basis of automated processing, any decision that produces legal effects concerning you or significantly affects you.</span></li>
+  <li><span class="fr">Nous ne vendons aucun médicament et ne détenons aucun stock.</span><span class="en">We do not sell any medicine and do not hold any stock.</span></li>
 </ul>
-
-<h2><span class="fr">6. Durée de conservation</span><span class="en">6. Retention</span></h2>
+<h2><span class="fr">4. Votre consentement</span><span class="en">4. Your consent</span></h2>
+<p class="fr">4.1 <strong>Premier message.</strong> Avant le traitement de votre premier message, le service vous présente en un court texte l’essentiel : qui nous sommes, ce que nous faisons de votre message pour vous répondre, et un lien vers cette politique. Vous manifestez votre acceptation dans les conditions de l’article 2 des CGU.</p>
+<p class="en">4.1 <strong>First message.</strong> Before your first message is processed, the service gives you the essentials in a short text: who we are, what we do with your message in order to answer you, and a link to this policy. You accept under the conditions of Article 2 of the Terms.</p>
+<p class="fr">4.2 <strong>Choix facultatif.</strong> Dans le même parcours, une seule question distincte et claire, sans case pré cochée, vous propose les niveaux 2 et 3. Sans réponse, la réponse vaut non. Vous pouvez la modifier à tout moment par le moyen indiqué dans le service ou par e-mail à <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>.</p>
+<p class="en">4.2 <strong>Optional choice.</strong> In the same flow, a single separate and clear question, with no pre-ticked box, offers you levels 2 and 3. If you do not answer, the answer is no. You can change it at any time by the means indicated in the service or by email to <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>.</p>
+<p class="fr">4.3 <strong>Preuve.</strong> Nous conservons la preuve de votre choix (date, version du texte, réponse).</p>
+<p class="en">4.3 <strong>Proof.</strong> We keep proof of your choice (date, version of the text, answer).</p>
+<p class="fr">4.4 <strong>Retrait.</strong> Le retrait est aussi simple que le consentement. Il ne rend pas illégal le traitement antérieur. Nous cessons ensuite d’utiliser vos données pour les niveaux concernés.</p>
+<p class="en">4.4 <strong>Withdrawal.</strong> Withdrawing consent is as simple as giving it. It does not make earlier processing unlawful. We then stop using your data for the levels concerned.</p>
+<p class="fr">4.5 <strong>Études formelles.</strong> Si une étude de recherche encadrée vous propose d’y participer, son propre formulaire de consentement s’applique à cette étude. Il prévaut sur cette politique pour les données de l’étude. Votre participation n’est jamais présumée à partir de votre acceptation des CGU.</p>
+<p class="en">4.5 <strong>Formal studies.</strong> If a supervised research study invites you to take part, its own consent form applies to that study. It prevails over this policy for the study data. Your participation is never presumed from your acceptance of the Terms.</p>
+<h2><span class="fr">5. Données sensibles</span><span class="en">5. Sensitive data</span></h2>
+<p class="fr">Certains services traitent des données sensibles. Même sans diagnostic, chercher un produit sanguin ou un médicament peut révéler un état de santé ; un service civique peut révéler une opinion politique. Ces données :</p>
+<p class="en">Some services process sensitive data. Even without a diagnosis, looking for a blood product or a medicine may reveal a health condition; a civic service may reveal a political opinion. This data:</p>
 <ul>
-  <li><span class="fr">Contenu des conversations&#8239;: <strong>12 mois</strong> au maximum, puis suppression.</span><span class="en">Conversation content: <strong>12 months</strong> maximum, then deleted.</span></li>
-  <li><span class="fr">Données agrégées et non identifiantes (volumes de demande par produit, zone et période)&#8239;: conservées sans limite de durée, car elles ne permettent plus de vous identifier.</span><span class="en">Aggregated, non-identifying data (request volumes by product, area and period): kept without time limit, as it can no longer identify you.</span></li>
-  <li><span class="fr">Courriels&#8239;: 24 mois.</span><span class="en">Emails: 24 months.</span></li>
+  <li><span class="fr">ne sont traitées que dans les services dont l’annexe le prévoit ;</span><span class="en">is processed only in services whose annex provides for it;</span></li>
+  <li><span class="fr">font l’objet de garanties renforcées et, si la loi l’exige, d’un consentement explicite et d’une autorisation de l’Autorité ;</span><span class="en">is subject to stronger safeguards and, if the law requires it, to explicit consent and an authorisation from the Authority;</span></li>
+  <li><span class="fr">ne servent <strong>jamais</strong> aux niveaux 2 et 3 sans votre accord explicite pour cette finalité précise, et après retrait des éléments identifiants ;</span><span class="en">is <strong>never</strong> used for levels 2 and 3 without your explicit agreement for that specific purpose, and after identifying elements have been removed;</span></li>
 </ul>
-
-<h2><span class="fr">7. Vos droits</span><span class="en">7. Your rights</span></h2>
-<p class="fr">Conformément à la loi n°&#8239;2024/017, vous disposez des droits d'accès, de rectification, d'effacement, d'opposition et de limitation, ainsi que du droit de retirer votre consentement à tout moment.</p>
-<p class="en">Under Law No.&nbsp;2024/017 you have the rights of access, rectification, erasure, objection and restriction, and the right to withdraw your consent at any time.</p>
-<p class="fr">Pour les exercer&#8239;: écrivez à <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>, ou envoyez <strong>STOP</strong> au service WhatsApp pour cesser de recevoir des messages. Nous répondons dans un délai de 30 jours. Vous pouvez également saisir l'autorité camerounaise compétente en matière de protection des données.</p>
-<p class="en">To exercise them: write to <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>, or send <strong>STOP</strong> to the WhatsApp service to stop receiving messages. We reply within 30 days. You may also lodge a complaint with the competent Cameroonian data protection authority.</p>
-<p class="fr">Les données agrégées déjà anonymisées ne peuvent plus être rattachées à vous et ne peuvent donc pas être retirées individuellement.</p>
-<p class="en">Aggregated data that has already been anonymised can no longer be linked to you and therefore cannot be individually withdrawn.</p>
-
-<h2><span class="fr">8. Sécurité</span><span class="en">8. Security</span></h2>
-<p class="fr">Les accès sont nominatifs et restreints, et les données sont anonymisées automatiquement. Aucun système n'est infaillible&#8239;: en cas de violation de données susceptible de vous porter atteinte, nous informerons les personnes concernées et l'autorité compétente dans les conditions prévues par la loi.</p>
-<p class="en">Access is named and restricted, and data is anonymised automatically. No system is infallible: in the event of a data breach likely to affect you, we will inform the people concerned and the competent authority as provided by law.</p>
-
-<h2><span class="fr">9. Mineurs</span><span class="en">9. Minors</span></h2>
-<p class="fr">Le service s'adresse aux personnes majeures. Un mineur ne doit l'utiliser qu'avec l'accord d'un parent ou d'un tuteur.</p>
-<p class="en">The service is intended for adults. A minor should use it only with the agreement of a parent or guardian.</p>
-
-<h2><span class="fr">10. Le service n'est pas un avis médical</span><span class="en">10. The service is not medical advice</span></h2>
-<p class="fr">Mvoe AI indique où un produit est déclaré disponible. Il ne pose pas de diagnostic, ne prescrit pas et ne remplace pas un professionnel de santé. <strong>En cas d'urgence, contactez les services de secours ou rendez-vous immédiatement à l'hôpital le plus proche</strong>. N'attendez pas une réponse du service.</p>
-<p class="en">Mvoe AI indicates where a product is reported to be available. It does not diagnose, does not prescribe and does not replace a health professional. <strong>In an emergency, contact emergency services or go immediately to the nearest hospital</strong>. Do not wait for a reply from the service.</p>
-
-<h2><span class="fr">11. Modifications</span><span class="en">11. Changes</span></h2>
-<p class="fr">Cette politique sera mise à jour, notamment à l'ouverture du service. La date de version figure en haut de page. Les modifications substantielles seront signalées aux utilisateurs actifs du service.</p>
-<p class="en">This policy will be updated, in particular at the opening of the service. The version date appears at the top of the page. Substantial changes will be notified to active users of the service.</p>
-
-<h2><span class="fr">12. Contact</span><span class="en">12. Contact</span></h2>
+<p class="fr">Les autres services ne sont pas soumis à ce régime renforcé.</p>
+<p class="en">The other services are not subject to this stronger regime.</p>
+<h2><span class="fr">6. Avec qui nous partageons vos données</span><span class="en">6. Who we share your data with</span></h2>
+<p class="fr">Seulement avec des catégories de destinataires, jamais avec des noms figés dans ce texte :</p>
+<p class="en">Only with categories of recipients, never with names fixed in this text:</p>
+<ul>
+  <li><span class="fr"><strong>plateformes de messagerie</strong> par lesquelles vous nous écrivez : par nature, vos messages transitent par leur infrastructure, située hors du Cameroun, et sont soumis à leurs conditions;</span><span class="en"><strong>messaging platforms</strong> through which you write to us: by nature, your messages pass through their infrastructure, located outside Cameroon, and are subject to their terms;</span></li>
+  <li><span class="fr"><strong>fournisseurs d’intelligence artificielle</strong>, qui comprennent la langue et interprètent les demandes, auxquels nous nous efforçons de ne pas transmettre d’éléments identifiants inutiles ;</span><span class="en"><strong>artificial intelligence providers</strong>, which understand language and interpret requests, to which we endeavour not to pass unnecessary identifying elements;</span></li>
+  <li><span class="fr"><strong>hébergeurs et services cloud</strong>, qui conservent les données sous obligations contractuelles de sécurité ;</span><span class="en"><strong>hosting providers and cloud services</strong>, which store the data under contractual security obligations;</span></li>
+  <li><span class="fr"><strong>établissements partenaires</strong>, qui reçoivent uniquement ce qui est nécessaire pour répondre à votre demande, jamais votre historique ;</span><span class="en"><strong>partner facilities</strong>, which receive only what is necessary to answer your request, never your history;</span></li>
+  <li><span class="fr"><strong>partenaires de recherche</strong>, seulement pour des données <strong>agrégées ou anonymisées</strong>, ou avec votre consentement distinct ;</span><span class="en"><strong>research partners</strong>, only for <strong>aggregated or anonymised</strong> data, or with your separate consent;</span></li>
+  <li><span class="fr"><strong>autorités</strong>, lorsque la loi l’impose.</span><span class="en"><strong>authorities</strong>, where the law requires it.</span></li>
+</ul>
+<p class="fr">Nos sous-traitants agissent sur nos instructions, avec un contrat qui leur impose confidentialité et sécurité. Les catégories de destinataires sont indiquées ci-dessus, dans la présente Politique tenue à jour sur mvoeai.com. La liste des pays concernés et des garanties applicables est publiée sur mvoeai.com, avec la présente Politique.</p>
+<p class="en">Our processors act on our instructions, under a contract that requires confidentiality and security. The categories of recipients are set out above, in this Policy, kept up to date on mvoeai.com. The list of countries concerned and applicable safeguards is published on mvoeai.com, with this Policy.</p>
+<h2><span class="fr">7. Transferts hors du Cameroun</span><span class="en">7. Transfers outside Cameroon</span></h2>
+<p class="fr">Vos données peuvent être traitées hors du Cameroun par nos sous-traitants. Un transfert n’a lieu que si <strong>les formalités et garanties exigées par la loi sont remplies</strong>. Tant que ces formalités ne sont pas accomplies pour un transfert donné, <strong>nous ne l’effectuons pas</strong> ou nous limitons le service concerné. Cette règle vaut quelles que soient les décisions futures de l’Autorité.</p>
+<p class="en">Your data may be processed outside Cameroon by our processors. A transfer takes place only if <strong>the formalities and safeguards required by law are completed</strong>. Until these formalities have been completed for a given transfer, <strong>we do not carry it out</strong> or we limit the service concerned. This rule applies whatever the Authority’s future decisions.</p>
+<h2><span class="fr">8. Durées de conservation</span><span class="en">8. Retention periods</span></h2>
+<div class="scroll"><table>
+  <tr><th><span class="fr">Donnée</span><span class="en">Data</span></th><th><span class="fr">Durée</span><span class="en">Period</span></th></tr>
+  <tr><td><span class="fr">Contenu identifiable des conversations (tous niveaux)</span><span class="en">Identifiable content of conversations (all levels)</span></td><td><span class="fr"><strong>12 mois au maximum</strong>, puis suppression ou conversion en version anonymisée</span><span class="en"><strong>12 months at most</strong>, then deletion or conversion to an anonymised version</span></td></tr>
+  <tr><td><span class="fr">Messages vocaux, images et documents envoyés</span><span class="en">Voice messages, images and documents sent</span></td><td><span class="fr">30 jours au maximum, puis suppression ; le texte qui en est tiré suit la durée du contenu des conversations</span><span class="en">30 days at most, then deletion; the text derived from them follows the period for conversation content</span></td></tr>
+  <tr><td><span class="fr">Identifiant du compte et fonction du déclarant</span><span class="en">Account identifier and role of the person reporting</span></td><td><span class="fr">12 mois après le dernier échange, hors preuve de consentement</span><span class="en">12 months after the last exchange, except for proof of consent</span></td></tr>
+  <tr><td><span class="fr">Données agrégées ou anonymisées (volumes par produit, zone et période)</span><span class="en">Aggregated or anonymised data (volumes by product, area and period)</span></td><td><span class="fr">sans limite, car elles ne permettent plus de vous identifier</span><span class="en">no limit, because it can no longer identify you</span></td></tr>
+  <tr><td><span class="fr">Données utilisées pour les niveaux 2 et 3</span><span class="en">Data used for levels 2 and 3</span></td><td><span class="fr">Tant que votre consentement n’est pas retiré, dans la limite des 12 mois ci-dessus pour tout contenu identifiable</span><span class="en">Until your consent is withdrawn, within the 12-month limit above for any identifiable content</span></td></tr>
+  <tr><td><span class="fr">Courriels</span><span class="en">Emails</span></td><td><span class="fr">24 mois</span><span class="en">24 months</span></td></tr>
+  <tr><td><span class="fr">Preuve de consentement</span><span class="en">Proof of consent</span></td><td><span class="fr">3 ans à compter du retrait du consentement ou du dernier échange</span><span class="en">3 years from the withdrawal of consent or the last exchange</span></td></tr>
+  <tr><td><span class="fr">Journaux d’hébergement et de sécurité</span><span class="en">Hosting and security logs</span></td><td><span class="fr">36 mois, sauf durée plus longue imposée par la loi</span><span class="en">36 months, unless the law requires longer</span></td></tr>
+  <tr><td><span class="fr">Obligations légales</span><span class="en">Legal obligations</span></td><td><span class="fr">Durée fixée par le texte applicable</span><span class="en">Period set by the applicable text</span></td></tr>
+</table></div>
+<p class="fr">Les durées propres à chaque service figurent dans son annexe. Nous conservons les données <strong>aussi longtemps que nécessaire et pas au-delà</strong>, pour chaque finalité.</p>
+<p class="en">The periods specific to each service are set out in its annex. We keep data <strong>for as long as necessary and no longer</strong>, for each purpose.</p>
+<h2><span class="fr">9. Vos droits</span><span class="en">9. Your rights</span></h2>
+<p class="fr">Vous pouvez : être informé ; accéder à vos données ; les faire rectifier ; demander leur effacement; vous opposer à un traitement ; demander sa limitation ; retirer votre consentement ; recevoir vos données dans un format utilisable ; <strong>ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé</strong>, et obtenir une intervention humaine, présenter vos observations et contester une telle décision ; saisir l’Autorité de protection des données à caractère personnel et les tribunaux. Pour un mineur, son représentant légal exerce ces droits.</p>
+<p class="en">You can: be informed; access your data; have it corrected; ask for it to be erased; object to processing; ask for it to be restricted; withdraw your consent; receive your data in a usable format; <strong>not be subject to a decision based solely on automated processing</strong>, and obtain human intervention, give your point of view and contest such a decision; refer the matter to the personal data protection Authority and the courts. For a minor, the legal representative exercises these rights.</p>
+<p class="fr">Pour les exercer : écrivez à <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>. Nous répondons dans un délai de <strong>30 jours</strong>. Nous pouvons vous demander de justifier de votre identité, sans exiger plus que nécessaire. <strong>Les données déjà anonymisées, ou agrégées ne permettant d’identifier personne, ne peuvent plus être rattachées à vous et ne peuvent donc pas être retirées individuellement.</strong></p>
+<p class="en">To exercise them, write to <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a>. We reply within <strong>30 days</strong>. We may ask you to prove your identity, without asking for more than necessary. <strong>Data that has already been anonymised, or aggregated so that no one can be identified, can no longer be linked to you and therefore cannot be withdrawn individually.</strong></p>
+<h2><span class="fr">10. Sécurité</span><span class="en">10. Security</span></h2>
+<p class="fr">Les accès sont nominatifs et restreints. Nous appliquons des mesures techniques et organisationnelles adaptées : chiffrement en transit et au repos, journalisation, séparation des données, mesures de limitation des éléments identifiants, tests réguliers. Aucun système n’est infaillible. En cas de violation susceptible de vous porter atteinte, nous informerons les personnes concernées et l’Autorité dans les conditions prévues par la loi.</p>
+<p class="en">Access is individual and restricted. We apply appropriate technical and organisational measures: encryption in transit and at rest, logging, separation of data, measures to limit identifying elements, regular tests. No system is infallible. If a breach is likely to harm you, we will inform the people concerned and the Authority as provided by law.</p>
+<h2><span class="fr">11. Mineurs</span><span class="en">11. Minors</span></h2>
+<p class="fr">Le service s’adresse aux personnes majeures. Un mineur ne doit l’utiliser qu’avec l’accord d’un parent ou d’un tuteur légal. Pour un mineur connu ou présumé, nous n’appliquons que le niveau 1, sauf accord du représentant légal (article 4 des CGU).</p>
+<p class="en">The service is intended for adults. A minor should use it only with the agreement of a parent or legal guardian. For a known or presumed minor, we apply level 1 only, unless the legal representative agrees (Article 4 of the Terms).</p>
+<h2><span class="fr">12. Ce n’est pas un avis d’expert</span><span class="en">12. This is not expert advice</span></h2>
+<p class="fr">Nos services fournissent de l’information. Ils ne remplacent pas l’avis d’un expert ou d’un professionnel qualifié (médecin, pharmacien, juriste, organisme électoral compétent) et ne posent ni diagnostic ni prescription. Vous restez responsable de l’usage que vous faites de nos messages et des décisions que vous prenez, sans préjudice de notre responsabilité prévue par la loi. En cas d’urgence, contactez les services de secours ou rendez-vous à l’hôpital le plus proche. N’attendez pas la réponse du service.</p>
+<p class="en">Our services provide information. They do not replace the advice of an expert or qualified professional (doctor, pharmacist, lawyer, competent electoral body) and give neither diagnosis nor prescription. You remain responsible for how you use our messages and for the decisions you take, without prejudice to our liability under the law. In an emergency, contact the emergency services or go to the nearest hospital. Do not wait for the service to reply.</p>
+<h2><span class="fr">13. Modifications</span><span class="en">13. Changes</span></h2>
+<p class="fr">Nous modifions cette politique selon l’article 14 des CGU. La date et le numéro de version figurent en haut de page. Une modification qui change les finalités, élargit les catégories de données ou ajoute des données sensibles redemande votre choix. Les autres modifications substantielles sont signalées aux utilisateurs actifs.</p>
+<p class="en">We change this policy in accordance with Article 14 of the Terms. The date and version number appear at the top of the page. A change that alters the purposes, extends the categories of data or adds sensitive data asks for your choice again. Active users are notified of other substantial changes.</p>
+<h2><span class="fr">14. Contact</span><span class="en">14. Contact</span></h2>
 <p class="fr">Mvoe AI · Yaoundé, Cameroun · <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a></p>
 <p class="en">Mvoe AI · Yaoundé, Cameroon · <a href="mailto:contact@mvoeai.com">contact@mvoeai.com</a></p>
+
+<!-- A CONFIRMER AVANT PUBLICATION : pays et contrats (Stéphane) -->
+<h2 id="pays"><span class="fr">Pays concernés et garanties applicables</span><span class="en">Countries concerned and applicable safeguards</span></h2>
+<div class="scroll"><table>
+  <tr><th><span class="fr">Catégorie</span><span class="en">Category</span></th><th><span class="fr">Pays</span><span class="en">Country</span></th><th><span class="fr">Garanties</span><span class="en">Safeguards</span></th></tr>
+  <tr><td><span class="fr">Plateformes de messagerie</span><span class="en">Messaging platforms</span></td><td><span class="fr">États-Unis (stockage par défaut)</span><span class="en">United States (default storage)</span></td><td><span class="fr">Conditions de traitement des données du fournisseur</span><span class="en">Provider’s data processing terms</span></td></tr>
+  <tr><td><span class="fr">Automatisation</span><span class="en">Automation</span></td><td><span class="fr">Cameroun après la migration</span><span class="en">Cameroon after the migration</span></td><td><span class="fr">Contrat de sous-traitance</span><span class="en">Data processing agreement</span></td></tr>
+  <tr><td><span class="fr">Base de données</span><span class="en">Database</span></td><td><span class="fr">Cameroun</span><span class="en">Cameroon</span></td><td><span class="fr">Contrat de sous-traitance</span><span class="en">Data processing agreement</span></td></tr>
+  <tr><td><span class="fr">Fournisseurs d’IA</span><span class="en">AI providers</span></td><td><span class="fr">États-Unis</span><span class="en">United States</span></td><td><span class="fr">Contrat de sous-traitance</span><span class="en">Data processing agreement</span></td></tr>
+</table></div>
 
 </div>
 </main>
 
 <footer>
   <div class="container foot">
-    <div>© 2026 Mvoe AI</div>
-    <div><span class="fr">Avant lancement&#8239;: aucun service n'est encore ouvert au public.</span><span class="en">Pre-launch: no service is open to the public yet.</span></div>
-    <div><a href="/cgu"><span class="fr">Conditions générales d'utilisation</span><span class="en">Terms of Service</span></a></div>
+    <div>© 2027 Mvoe AI</div>
+    <div class="links"><a href="/cgu"><span class="fr">CGU</span><span class="en">Terms</span></a> <a href="/annexes"><span class="fr">Annexes</span><span class="en">Annexes</span></a></div>
   </div>
 </footer>
 
